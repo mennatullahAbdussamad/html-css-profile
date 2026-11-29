@@ -1,0 +1,257 @@
+body {
+    margin: 0;
+    background-color: #faf3eb;
+    color: #3b3340;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    background-color: #4a3f55;
+    padding: 15px 30px;
+}
+
+.logo {
+    color: #f2c9d3;
+    font-size: 30px;
+    font-weight: bold;
+    margin-right: 50px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    margin-right: 25px;
+}
+
+
+
+.hero{
+    padding: 60px 80px;
+}
+.photo{
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 50px;
+}
+.photo img{
+    width: 300px;
+    border: 5px solid #b5667d;
+}
+.hero-text{
+    display: inline-block;
+    vertical-align: middle;
+    width: 55%;
+}
+
+.hero h1 {
+    font-size: 45px;
+    text-transform: uppercase;
+    color: #4a3f55;
+}
+
+.hero p {
+    font-size: 22px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: #b5667d;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.about,
+.skills,
+.projects,
+.contact {
+    padding: 40px 80px;
+}
+
+.about h1,
+.skills h1,
+.projects h1,
+.contact h1 {
+    font-size: 40px;
+    text-transform: uppercase;
+    color: #4a3f55;
+}
+
+.about p {
+    font-size: 22px;
+    font-style: italic;
+    background-color: white;
+    border-left: 8px solid #b5667d;
+    padding: 15px 25px;
+}
+
+.skills p {
+    font-size: 20px;
+}
+
+.skills-table {
+    width: 100%;
+    border: 3px solid #4a3f55;
+    border-collapse: collapse;
+    font-size: 20px;
+    text-align: center;
+}
+
+.skills-table th,
+.skills-table td {
+    border: 2px solid #4a3f55;
+    padding: 12px;
+}
+
+.skills-table thead tr {
+    background-color: #4a3f55;
+    color: white;
+}
+
+.skills-table tbody tr:nth-child(odd) {
+    background-color: #f2c9d3;
+}
+
+.skills-table tbody tr:nth-child(even) {
+    background-color: white;
+}
+
+.skills-table tfoot td {
+    background-color: #b5667d;
+    color: white;
+    font-style: italic;
+}
+
+.card {
+    display: inline-block;
+    width: 350px;
+
+    overflow: auto;
+    background-color: white;
+    border: 3px solid #4a3f55;
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    height: 560px;
+    vertical-align: top;
+}
+
+.card img {
+    width: 95%;
+    height: 200px;
+    border: 2px solid #f2c9d3;
+}
+
+.card h2 {
+    font-size: 26px;
+    color: #4a3f55;
+}
+
+.card p {
+    font-size: 16px;
+}
+
+.card .tools {
+    font-style: italic;
+    font-weight: bold;
+    color: #b5667d;
+}
+
+.contact div {
+    margin-bottom: 20px;
+}
+
+.contact label {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: #4a3f55;
+    margin-bottom: 5px;
+}
+
+.contact input[type=text],
+.contact input[type=email],
+.contact select,
+.contact textarea {
+    width: 400px;
+    padding: 8px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    border: 2px solid #4a3f55;
+}
+
+.contact textarea {
+    height: 150px;
+}
+
+.contact input:focus,
+.contact select:focus,
+.contact textarea:focus {
+    background-color: #4a3f55;
+    color: white;
+}
+
+.contact input[type=submit],
+.contact input[type=reset] {
+    padding: 10px 30px;
+    font-size: 20px;
+    color: white;
+    border: none;
+    margin-right: 10px;
+}
+
+.contact input[type=submit] {
+    background-color: #b5667d;
+}
+
+.contact input[type=reset] {
+    background-color: #4a3f55;
+}
+
+.icons {
+    margin-top: 40px;
+}
+
+.contact .intro {
+    font-size: 20px;
+}
+
+.method {
+    display: inline-block;
+    width: 300px;
+    background-color: white;
+    border: 3px solid #4a3f55;
+    padding: 20px;
+    margin: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: #3b3340;
+}
+
+.method img {
+    width: 70px;
+    height: 70px;
+}
+
+.method h2 {
+    font-size: 26px;
+    color: #4a3f55;
+}
+
+.method p {
+    font-size: 16px;
+}
+
+.method:hover {
+    background-color: #f2c9d3;
+    border-color: #b5667d;
+}
+
+.about h2 {
+    font-size: 28px;
+    color: #b5667d;
+    margin-top: 35px;
+}
